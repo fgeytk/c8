@@ -1,0 +1,3 @@
+C:/Users/titou/Documents/emu/build/CMakeFiles/chip8_emu.dir
+C:/Users/titou/Documents/emu/build/CMakeFiles/edit_cache.dir
+C:/Users/titou/Documents/emu/build/CMakeFiles/rebuild_cache.dir
